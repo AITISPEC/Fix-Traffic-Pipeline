@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-import sys
-import io
 import argparse
+import io
 import os
 import signal
-import atexit
+import sys
 
 # Принудительно UTF-8
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
@@ -17,8 +16,8 @@ if data_path not in sys.path:
     sys.path.insert(0, data_path)
 
 from src.config_loader import load_game_config
-from src.network_monitor import NetworkMonitor
 from src.logger_setup import setup_game_logger
+from src.network_monitor import NetworkMonitor
 
 
 def signal_handler(sig, frame):

@@ -56,3 +56,4 @@ dump/
 dump_*.md
 tests/
 bugs/
+push.sh
