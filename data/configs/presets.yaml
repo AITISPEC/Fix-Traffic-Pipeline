@@ -10,7 +10,7 @@ games:
   list_flush_interval: 0
   list_rules: []
   config_downloaded: false
-  warp_supported: false
+  warp_supported: true
   version: 1
   IsUserPreset: false
   Installed: false
@@ -25,10 +25,10 @@ games:
   list_flush_interval: 0
   list_rules: []
   config_downloaded: false
-  warp_supported: false
+  warp_supported: true
   version: 1
   IsUserPreset: false
-  Installed: true
+  Installed: false
 - installed: false
   id: roblox
   name: Roblox
@@ -40,7 +40,7 @@ games:
   list_flush_interval: 0
   list_rules: []
   config_downloaded: false
-  warp_supported: false
+  warp_supported: true
   version: 1
   IsUserPreset: false
   Installed: false
@@ -62,7 +62,7 @@ games:
 - installed: false
   id: breakpoint
   name: 'Ghost Recon: Breakpoint'
-  config_url: ''
+  config_url: https://raw.githubusercontent.com/AITISPEC/Fix-Traffic-Pipeline/refs/heads/main/data/configs/breakpoint.yaml
   target_processes: []
   scan_interval: 0
   logged_connections_max: 0
@@ -70,14 +70,14 @@ games:
   list_flush_interval: 0
   list_rules: []
   config_downloaded: false
-  warp_supported: false
+  warp_supported: true
   version: 1
   IsUserPreset: false
-  Installed: true
+  Installed: false
 - installed: false
   id: robrun
-  name: 'Ron Run'
-  config_url: ''
+  name: Rob Run
+  config_url: https://raw.githubusercontent.com/AITISPEC/Fix-Traffic-Pipeline/refs/heads/main/data/configs/robrun.yaml
   target_processes: []
   scan_interval: 0
   logged_connections_max: 0
@@ -85,7 +85,7 @@ games:
   list_flush_interval: 0
   list_rules: []
   config_downloaded: false
-  warp_supported: false
+  warp_supported: true
   version: 1
   IsUserPreset: false
-  Installed: true
+  Installed: false

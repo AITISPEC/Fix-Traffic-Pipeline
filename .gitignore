@@ -54,6 +54,8 @@ extra/
 .claude/
 dump/
 dump_*.md
+dump_for_ai.bat
 tests/
 bugs/
 push.sh
+cls.sh

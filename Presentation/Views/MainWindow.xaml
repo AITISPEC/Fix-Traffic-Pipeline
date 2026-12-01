@@ -8,6 +8,8 @@
         xmlns:controls="clr-namespace:System.Windows.Controls;assembly=PresentationFramework"
         xmlns:hc="https://handyorg.github.io/handycontrol"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        mc:Ignorable="d"
         Title="Fix Traffic Pipeline" Height="600" Width="919.1"
         WindowStartupLocation="CenterScreen"
         ResizeMode="NoResize"
