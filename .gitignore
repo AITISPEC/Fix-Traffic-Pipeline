@@ -56,6 +56,7 @@ dump/
 dump_*.md
 dump_for_ai.bat
 tests/
+release/
 bugs/
 push.sh
 cls.sh

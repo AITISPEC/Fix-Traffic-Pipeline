@@ -1,4 +1,0 @@
-psutil
-watchdog
-pyyaml
-pip-review
